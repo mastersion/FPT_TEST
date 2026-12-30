@@ -1,0 +1,26 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+# Private data and generated artifacts
+.local-data/
+uploads/
+private-data/
+*.sqlite*
+*.db
+*.db-*
+*.log
+*.safetensors
+*.gguf
+*.pt
+# Development environments and caches
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.DS_Store
